@@ -1,3 +1,5 @@
+<img width="1484" height="1060" alt="Technical Engineering Drawing with Title Block" src="https://github.com/user-attachments/assets/a08b3bed-3494-40f5-a9de-00b3a307387a" />
+<img width="1484" height="1060" alt="Technical Engineering Drawing with Title Block" src="https://github.com/user-attachments/assets/e09e824d-ec39-45b3-8546-cf631059c3f0" />
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
 ## Date:
 
@@ -71,6 +73,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="1484" height="1060" alt="Technical Engineering Drawing with Title Block (1)" src="https://github.com/user-attachments/assets/a4136753-b65d-484e-bb9d-8dfbd5df6821" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
